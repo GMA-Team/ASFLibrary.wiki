@@ -16,41 +16,41 @@ Waiting for release......
 
 ## Development
 
-- [Configure](./configure.md)
+- [Configure](./configure)
   - Software
   - Library
   - Permission
   - Setting
   
-- [Upload](./upload.md)
+- [Upload](./upload)
   - Login
   - Login result
   - Progress Monitor
   - Upload
   
-- [Download](./download.md)
+- [Download](./download)
   - Login
   - Login result
   - Progress Monitor
   - Download
   
-- [Delete](./delete.md)
+- [Delete](./delete)
   - Login
   - Login result
   - Delete
 
-- [List](./list.md)
+- [List](./list)
   - Login
   - Login result
   - List result
   - List
   
-- [New Folder](./newFolder.md)
+- [New Folder](./newFolder)
   - Login
   - Login result
   - New Folder
   
-- [Rename](./rename.md)
+- [Rename](./rename)
   - Login
   - Login result
   - Rename
