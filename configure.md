@@ -21,14 +21,6 @@ to make sure that you have same Software
 - JRE: 1.8.0_202-release-1483-b03 amd64
 - JVM: OpenJDK 64-Bit Server VM by JetBrains s.r.o
 
-### Library
-
-In this part, you can follow the information above, add libraries in gradle, you can add code in build.gradle and sync it to add libraries.
-
-- commons io: 2.6
-- jsch: 0.1.55
-- okhttp3: 3.8.1
-
 ### Permission
 
 In order to make app run normally, you must add those permission in `AndroidManifest.xml`.
